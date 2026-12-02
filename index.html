@@ -1,0 +1,479 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#09090b">
+  <title>Creative Work the World Needs</title>
+  <link rel="preload" href="creative-collage.webp" as="image">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap">
+  <link rel="stylesheet" href="hero.css">
+  <link rel="stylesheet" href="sections.css">
+  <script src="intro.js" defer></script>
+  <script src="hero.js" defer></script>
+  <script src="sections.js" defer></script>
+  <script src="growth.js" defer></script>
+  <script src="worldmap.js" defer></script>
+  <script src="vendor--three.min.js" defer></script>
+  <script src="vendor--earth-texture.js" defer></script>
+  <script src="globe.js" defer></script>
+</head>
+<body>
+  <main>
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="hero__content">
+      <div class="collage">
+        <h1 class="collage__heading" id="hero-title" aria-label="Creative work the world needs">
+          <span class="collage__phrase collage__phrase--creative"><span>Creative</span></span>
+          <span class="collage__phrase collage__phrase--work"><span>Work the</span></span>
+          <span class="collage__phrase collage__phrase--world"><span>World needs</span></span>
+        </h1>
+        <div class="collage__art collage__art--object" role="img" aria-label="A yellow rope loop around an orange glass orb"></div>
+        <div class="collage__art collage__art--paper" role="img" aria-label="A textured collage of blue, green, and yellow paper shapes"></div>
+        <div class="collage__art collage__art--cyclist" role="img" aria-label="A cyclist in a lavender jacket riding through a blue underpass"></div>
+        <div class="collage__graphic" aria-hidden="true"><span></span></div>
+      </div>
+
+      <div class="hero__bar">
+        <nav class="hero-nav" aria-label="Main navigation">
+          <a href="#work">Work</a>
+          <a href="#solutions">About</a>
+          <a href="#ideas">News</a>
+          <a href="#contact">Contact</a>
+          <button class="theme-toggle" type="button" aria-label="Light mode" aria-pressed="false" hidden>
+            <span aria-hidden="true"></span>
+          </button>
+        </nav>
+      </div>
+    </div>
+
+    <div class="intro" hidden>
+      <canvas aria-hidden="true"></canvas>
+      <div class="intro__title" aria-hidden="true"></div>
+      <button class="intro__skip" type="button">Skip intro</button>
+    </div>
+  </section>
+
+  <!-- ===================== AFTER HERO ===================== -->
+  <div class="site" data-theme="light">
+
+    <header class="site-header" aria-label="Site">
+      <div class="site-header__blur" aria-hidden="true"></div>
+      <a class="site-header__logo" href="#" aria-label="Vital Web Solution home">
+        <img class="site-header__logo-mark--dark" src="vital-header-dark.svg" alt="" width="508" height="240">
+        <img class="site-header__logo-mark--light" src="vital-header-light.svg" alt="" width="508" height="240">
+      </a>
+      <nav class="site-header__nav" aria-label="Sections">
+        <a href="#work">Work</a>
+        <a href="#solutions">Solutions</a>
+        <a href="#approach">Approach</a>
+        <a href="#ideas">Ideas</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <a class="site-header__cta" href="#contact">Let’s talk</a>
+    </header>
+
+    <div class="site__main">
+    <!-- 0. Headline -->
+    <section class="headline" aria-label="Who we are">
+      <div class="trail" aria-hidden="true"></div>
+      <h2 class="headline__text wrap" aria-label="We make things that matter to people.">
+        <span class="headline__line" aria-hidden="true"><span class="hw"><span>We</span></span> <span class="hw"><span>make</span></span> <span class="hw"><span>things</span></span> <span class="hw"><span>that</span></span></span>
+        <span class="headline__line" aria-hidden="true"><span class="hw"><span>matter</span></span> <span class="hw"><span>to</span></span> <span class="hw hw--accent hw--rot" data-words="people,users,culture,business,brands,everyone"><span>people<span class="hw-dot">.</span></span></span></span>
+      </h2>
+    </section>
+
+    <!-- 1. Statement + quick links -->
+    <section class="statement" aria-label="About the studio">
+      <div class="wrap statement__grid">
+        <div class="statement__copy">
+          <p class="statement__text" data-reveal-words>Anyone can make. Creating work that resonates with people and moves a business forward is the hard part. It takes design, technology and human judgment.</p>
+          <p class="statement__body">We’re a small team of strategists, designers and engineers. We start with the people who will use the work, build it with your team, and keep improving it after launch.</p>
+          <div class="statement__cta">
+            <a class="btn btn--dark" href="#work">See the work <i aria-hidden="true">→</i></a>
+            <a class="btn btn--line" href="#contact">Let’s talk <i aria-hidden="true">→</i></a>
+          </div>
+        </div>
+        <figure class="statement__art">
+          <img src="editorial-collage.webp" alt="Collage of a hand drawing a spiral on a yellow sun with a grid paper background" width="1402" height="1122" loading="lazy" decoding="async">
+        </figure>
+      </div>
+    </section>
+
+    <!-- 2. Brand grid -->
+    <section class="brands" aria-label="Brands featured in the portfolio">
+      <ul class="wrap brands__grid" id="client-brands" role="list" data-brand-grid>
+        <li>
+          <a class="brand-card" href="https://arfa-khushboo.com/" target="_blank" rel="noopener" aria-label="Visit Arfa Khushboo website">
+            <img class="bm bm--compact" src="client-logos--black--arfa-khushboo-black.svg" alt="Arfa Khushboo" width="360" height="146" loading="lazy" decoding="async">
+            <span class="brand-card__preview" style="--preview-duration: 8.9s" aria-hidden="true">
+              <img class="brand-card__page" src="client-previews--arfa-khushboo.webp" alt="" width="864" height="8084" loading="lazy" decoding="async">
+            </span>
+            <span class="brand-card__cta" aria-hidden="true">Visit now <span>&#8599;</span></span>
+          </a>
+        </li>
+        <li>
+          <a class="brand-card" href="https://cdmoworld.com/" target="_blank" rel="noopener" aria-label="Visit CDMO World website">
+            <img class="bm" src="client-logos--color--cdmo-world.svg" alt="CDMO World" width="490" height="75" loading="lazy" decoding="async">
+            <span class="brand-card__preview" style="--preview-duration: 5.9s" aria-hidden="true">
+              <img class="brand-card__page" src="client-previews--cdmo-world.webp" alt="" width="588" height="2281" loading="lazy" decoding="async">
+            </span>
+            <span class="brand-card__cta" aria-hidden="true">Visit now <span>&#8599;</span></span>
+          </a>
+        </li>
+        <li>
+          <a class="brand-card" href="https://corporateyou.de/" target="_blank" rel="noopener" aria-label="Visit CorporateYou website">
+            <img class="bm" src="client-logos--color--corporateyou.webp" alt="CorporateYou" width="720" height="688" loading="lazy" decoding="async">
+            <span class="brand-card__preview" style="--preview-duration: 8.2s" aria-hidden="true">
+              <img class="brand-card__page" src="client-previews--corporateyou.webp" alt="" width="864" height="6857" loading="lazy" decoding="async">
+            </span>
+            <span class="brand-card__cta" aria-hidden="true">Visit now <span>&#8599;</span></span>
+          </a>
+        </li>
+        <li>
+          <a class="brand-card" href="https://flasherfleetsolutions.com/" target="_blank" rel="noopener" aria-label="Visit Flasher Fleet Solutions website">
+            <img class="bm" src="client-logos--color--flasher-fleet-solutions.svg" alt="Flasher Fleet Solutions" width="864" height="197" loading="lazy" decoding="async">
+            <span class="brand-card__preview" style="--preview-duration: 6.3s" aria-hidden="true">
+              <img class="brand-card__page" src="client-previews--flasher-fleet-solutions.webp" alt="" width="864" height="3918" loading="lazy" decoding="async">
+            </span>
+            <span class="brand-card__cta" aria-hidden="true">Visit now <span>&#8599;</span></span>
+          </a>
+        </li>
+        <li>
+          <a class="brand-card" href="https://freeportfamilychiro.com/" target="_blank" rel="noopener" aria-label="Visit Freeport Family Chiropractic &amp; Acupuncture website">
+            <img class="bm" src="client-logos--color--freeport.webp" alt="Freeport Family Chiropractic &amp; Acupuncture" width="960" height="170" loading="lazy" decoding="async">
+            <span class="brand-card__preview" style="--preview-duration: 8.6s" aria-hidden="true">
+              <img class="brand-card__page" src="client-previews--freeport.webp" alt="" width="864" height="7564" loading="lazy" decoding="async">
+            </span>
+            <span class="brand-card__cta" aria-hidden="true">Visit now <span>&#8599;</span></span>
+          </a>
+        </li>
+        <li>
+          <a class="brand-card" href="https://home-careconnect.com/" target="_blank" rel="noopener" aria-label="Visit Home Care Connect website">
+            <img class="bm" src="client-logos--color--home-care-connect.svg" alt="Home Care Connect" width="150" height="140" loading="lazy" decoding="async">
+            <span class="brand-card__preview" style="--preview-duration: 6.3s" aria-hidden="true">
+              <img class="brand-card__page" src="client-previews--home-care-connect.webp" alt="" width="864" height="3972" loading="lazy" decoding="async">
+            </span>
+            <span class="brand-card__cta" aria-hidden="true">Visit now <span>&#8599;</span></span>
+          </a>
+        </li>
+        <li>
+          <a class="brand-card" href="https://shippingcontainerskansas.com/" target="_blank" rel="noopener" aria-label="Visit KiddCo Storage &amp; Containers website">
+            <img class="bm" src="client-logos--color--kidco.svg" alt="KiddCo Storage &amp; Containers" width="402" height="126" loading="lazy" decoding="async">
+            <span class="brand-card__preview" style="--preview-duration: 6.8s" aria-hidden="true">
+              <img class="brand-card__page" src="client-previews--kidco.webp" alt="" width="864" height="4675" loading="lazy" decoding="async">
+            </span>
+            <span class="brand-card__cta" aria-hidden="true">Visit now <span>&#8599;</span></span>
+          </a>
+        </li>
+        <li>
+          <a class="brand-card" href="https://marble-cosmetics.com/" target="_blank" rel="noopener" aria-label="Visit Marble Cosmetics website">
+            <img class="bm" src="client-logos--original--marble.svg" alt="Marble Cosmetics" width="124" height="50" loading="lazy" decoding="async">
+            <span class="brand-card__preview" style="--preview-duration: 6.8s" aria-hidden="true">
+              <img class="brand-card__page" src="client-previews--marble.webp" alt="" width="864" height="4695" loading="lazy" decoding="async">
+            </span>
+            <span class="brand-card__cta" aria-hidden="true">Visit now <span>&#8599;</span></span>
+          </a>
+        </li>
+        <li>
+          <a class="brand-card" href="https://mayfairliving.ae/" target="_blank" rel="noopener" aria-label="Visit Mayfair Living website">
+            <img class="bm" src="client-logos--color--mayfair.webp" alt="Mayfair Living" width="479" height="280" loading="lazy" decoding="async">
+            <span class="brand-card__preview" style="--preview-duration: 7.0s" aria-hidden="true">
+              <img class="brand-card__page" src="client-previews--mayfair.webp" alt="" width="864" height="4998" loading="lazy" decoding="async">
+            </span>
+            <span class="brand-card__cta" aria-hidden="true">Visit now <span>&#8599;</span></span>
+          </a>
+        </li>
+        <li>
+          <a class="brand-card" href="https://poolscienceguy.com/" target="_blank" rel="noopener" aria-label="Visit The Pool Science Guy website">
+            <img class="bm" src="client-logos--color--pool-science-guy.webp" alt="The Pool Science Guy" width="960" height="316" loading="lazy" decoding="async">
+            <span class="brand-card__preview" style="--preview-duration: 6.9s" aria-hidden="true">
+              <img class="brand-card__page" src="client-previews--pool-science-guy.webp" alt="" width="864" height="4792" loading="lazy" decoding="async">
+            </span>
+            <span class="brand-card__cta" aria-hidden="true">Visit now <span>&#8599;</span></span>
+          </a>
+        </li>
+        <li>
+          <a class="brand-card" href="https://soulshineindustries.com/" target="_blank" rel="noopener" aria-label="Visit Soul Shine website">
+            <img class="bm" src="client-logos--black--soul-shine-black.svg" alt="Soul Shine" width="236" height="250" loading="lazy" decoding="async">
+            <span class="brand-card__preview" style="--preview-duration: 8.9s" aria-hidden="true">
+              <img class="brand-card__page" src="client-previews--soul-shine.webp" alt="" width="864" height="8022" loading="lazy" decoding="async">
+            </span>
+            <span class="brand-card__cta" aria-hidden="true">Visit now <span>&#8599;</span></span>
+          </a>
+        </li>
+        <li>
+          <a class="brand-card" href="https://synergycreationsdigital.com/" target="_blank" rel="noopener" aria-label="Visit Synergy Creations website">
+            <img class="bm bm--stacked" src="client-logos--color--synergy-creations.svg" alt="Synergy Creations" width="146" height="114" loading="lazy" decoding="async">
+            <span class="brand-card__preview" style="--preview-duration: 7.6s" aria-hidden="true">
+              <img class="brand-card__page" src="client-previews--synergy-creations.webp" alt="" width="864" height="5910" loading="lazy" decoding="async">
+            </span>
+            <span class="brand-card__cta" aria-hidden="true">Visit now <span>&#8599;</span></span>
+          </a>
+        </li>
+        <li>
+          <a class="brand-card" href="https://impexfurniture.com/" target="_blank" rel="noopener" aria-label="Visit Impex Furniture UK website">
+            <img class="bm bm--wide" src="client-logos--color--trade-impex.svg" alt="Impex Furniture UK" width="654" height="133" loading="lazy" decoding="async">
+            <span class="brand-card__preview" style="--preview-duration: 6.0s" aria-hidden="true">
+              <img class="brand-card__page" src="client-previews--trade-impex.webp" alt="" width="864" height="3532" loading="lazy" decoding="async">
+            </span>
+            <span class="brand-card__cta" aria-hidden="true">Visit now <span>&#8599;</span></span>
+          </a>
+        </li>
+      </ul>
+    </section>
+
+
+    <!-- 2b. Services: icon grid that scrolls sideways -->
+    <section class="services" id="services" aria-labelledby="services-title">
+      <div class="services__pin">
+        <h2 class="display services__heading" id="services-title">Our services<span class="dot">.</span></h2>
+        <div class="services__viewport">
+          <div class="services__track">
+            <ul class="svc-row" role="list">
+              <li class="svc" style="--d:0ms"><span class="svc__icon" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><polyline points="8 31 17 21 27 28 40 15"/><circle cx="8" cy="31" r="3"/><circle cx="17" cy="21" r="3"/><circle cx="27" cy="28" r="3"/><circle cx="40" cy="15" r="3"/></svg></span><span class="svc__label">Analytics &amp; Strategy</span></li>
+              <li class="svc" style="--d:40ms"><span class="svc__icon" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="27" cy="24" r="13"/><circle cx="27" cy="24" r="7"/><circle cx="27" cy="24" r="1.8" fill="currentColor"/><line x1="5" y1="24" x2="25" y2="24"/><polyline points="9 20 5 24 9 28"/></svg></span><span class="svc__label">Branding &amp; Messaging</span></li>
+              <li class="svc" style="--d:80ms"><span class="svc__icon" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><rect x="10" y="9" width="28" height="30" rx="3"/><line x1="16" y1="17" x2="32" y2="17"/><line x1="16" y1="23" x2="32" y2="23"/><line x1="16" y1="29" x2="26" y2="29"/></svg></span><span class="svc__label">Content Marketing</span></li>
+              <li class="svc" style="--d:120ms"><span class="svc__icon" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 37l3-8 18-18 5 5-18 18z"/><line x1="29" y1="15" x2="34" y2="20"/><line x1="12" y1="37" x2="20" y2="34"/></svg></span><span class="svc__label">Copywriting</span></li>
+              <li class="svc" style="--d:160ms"><span class="svc__icon" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="11" width="32" height="26" rx="3"/><circle cx="17" cy="19" r="3"/><polyline points="8 33 18 25 25 30 31 24 40 32"/></svg></span><span class="svc__label">Creative &amp; Design</span></li>
+              <li class="svc" style="--d:200ms"><span class="svc__icon" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><polyline points="17 15 8 24 17 33"/><polyline points="31 15 40 24 31 33"/><line x1="27" y1="11" x2="21" y2="37"/></svg></span><span class="svc__label">Web Development</span></li>
+              <li class="svc" style="--d:240ms"><span class="svc__icon" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M22 8c1.2 9.5 5.5 13.8 15 15-9.5 1.2-13.8 5.5-15 15-1.2-9.5-5.5-13.8-15-15 9.5-1.2 13.8-5.5 15-15z"/><path d="M37 6c.5 3 1.8 4.4 4.8 4.8-3 .5-4.3 1.8-4.8 4.8-.5-3-1.8-4.3-4.8-4.8 3-.4 4.3-1.8 4.8-4.8z" fill="currentColor" stroke="none"/></svg></span><span class="svc__label">Applied AI</span></li>
+              <li class="svc" style="--d:280ms"><span class="svc__icon" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="10" width="30" height="11" rx="5.5"/><path d="M24 19v19l5-5 4 8 3.5-1.6-4-8h7z" fill="currentColor" stroke-linejoin="round"/></svg></span><span class="svc__label">Paid Media</span></li>
+              <li class="svc" style="--d:320ms"><span class="svc__icon" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="22" r="9"/><line x1="24.5" y1="28.5" x2="33" y2="37"/><circle cx="31" cy="14" r="1.6" fill="currentColor"/><circle cx="36" cy="14" r="1.6" fill="currentColor"/><circle cx="41" cy="14" r="1.6" fill="currentColor"/></svg></span><span class="svc__label">SEO / AEO / GEO</span></li>
+            </ul>
+            <ul class="svc-row" role="list">
+              <li class="svc" style="--d:360ms"><span class="svc__icon" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M10 9h20a4 4 0 0 1 4 4v9a4 4 0 0 1-4 4H19l-6 5v-5h-3a4 4 0 0 1-4-4v-9a4 4 0 0 1 4-4z"/><path d="M36 41l-6.2-5.8a3.6 3.6 0 0 1 6.2-3.6 3.6 3.6 0 0 1 6.2 3.6z" fill="currentColor"/></svg></span><span class="svc__label">Social Media</span></li>
+              <li class="svc" style="--d:400ms"><span class="svc__icon" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="12" width="34" height="24" rx="3"/><polyline points="8 14 24 27 40 14"/></svg></span><span class="svc__label">Email Marketing</span></li>
+              <li class="svc" style="--d:440ms"><span class="svc__icon" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="8" width="32" height="32" rx="3"/><line x1="8" y1="16" x2="40" y2="16"/><rect x="13" y="21" width="9" height="13" rx="1"/><line x1="27" y1="22" x2="35" y2="22"/><line x1="27" y1="28" x2="35" y2="28"/><line x1="27" y1="34" x2="32" y2="34"/></svg></span><span class="svc__label">UX Design</span></li>
+              <li class="svc" style="--d:480ms"><span class="svc__icon" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M7 36l7-22 7 22M10 29h8"/><path d="M27 14v22h7a5.5 5.5 0 0 0 0-11h-7m0 0h6a5.5 5.5 0 0 0 0-11h-6"/><line x1="40" y1="9" x2="22" y2="40" opacity=".5"/></svg></span><span class="svc__label">Conversion Optimization</span></li>
+              <li class="svc" style="--d:520ms"><span class="svc__icon" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="11" width="34" height="26" rx="4"/><path d="M21 18l9 6-9 6z" fill="currentColor"/></svg></span><span class="svc__label">Video &amp; Motion</span></li>
+              <li class="svc" style="--d:560ms"><span class="svc__icon" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M24 41s-12-11.5-12-20a12 12 0 0 1 24 0c0 8.5-12 20-12 20z"/><circle cx="24" cy="21" r="4.2"/></svg></span><span class="svc__label">Local Search</span></li>
+              <li class="svc" style="--d:600ms"><span class="svc__icon" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M11 17h26l-2.4 21H13.4z"/><path d="M18 17v-3a6 6 0 0 1 12 0v3"/></svg></span><span class="svc__label">Ecommerce</span></li>
+              <li class="svc" style="--d:640ms"><span class="svc__icon" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="24" cy="24" r="15"/><path d="M17.5 27.5a8 8 0 0 0 13 0"/><circle cx="19" cy="20" r="1.8" fill="currentColor"/><circle cx="29" cy="20" r="1.8" fill="currentColor"/></svg></span><span class="svc__label">Customer Experience</span></li>
+              <li class="svc" style="--d:680ms"><span class="svc__icon" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><line x1="8" y1="39" x2="40" y2="39"/><rect x="12" y="25" width="6" height="14" rx="1"/><rect x="21" y="15" width="6" height="24" rx="1"/><rect x="30" y="20" width="6" height="19" rx="1"/></svg></span><span class="svc__label">Reporting &amp; Insights</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Our work: pinned horizontal scroll -->
+    <section class="work" id="work" aria-labelledby="work-title" data-theme-switch="dark">
+      <div class="work__pin">
+        <h2 class="display wrap" id="work-title">Our work<span class="dot">.</span></h2>
+        <div class="work__viewport" role="region" aria-label="Work projects">
+          <ul class="work__track" role="list">
+            <li class="wcard">
+              <a href="#work">
+                <span class="wcard__media"><img src="work-marble-wide.webp" alt="Marble Cosmetics skincare products on pink marble plinths" width="1920" height="800" loading="lazy" decoding="async"></span>
+                <span class="wcard__text"><strong>Marble Cosmetics.</strong><span>Skincare brand campaign</span></span>
+              </a>
+            </li>
+            <li class="wcard">
+              <a href="#work">
+                <span class="wcard__media"><img src="work-kiddco-wide.webp" alt="Hands holding an orange KiddCo shipping container" width="1920" height="800" loading="lazy" decoding="async"></span>
+                <span class="wcard__text"><strong>KiddCo.</strong><span>Storage &amp; containers website</span></span>
+              </a>
+            </li>
+            <li class="wcard">
+              <a href="#work">
+                <span class="wcard__media"><img src="work-debtfreeme-wide.webp" alt="Two phones showing the DebtFreeMe payoff plan" width="1920" height="800" loading="lazy" decoding="async"></span>
+                <span class="wcard__text"><strong>DebtFreeMe.</strong><span>Debt payoff app design</span></span>
+              </a>
+            </li>
+            <li class="wcard">
+              <a href="#work">
+                <span class="wcard__media"><img src="work-poolscience-wide.webp" alt="The Pool Science Guy mascot beside a pool with water test kits" width="1920" height="800" loading="lazy" decoding="async"></span>
+                <span class="wcard__text"><strong>The Pool Science Guy.</strong><span>Brand character &amp; identity</span></span>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Never one and done: rotating wheel of cards -->
+    <section class="approach" id="approach" aria-labelledby="approach-title">
+      <div class="wrap approach__head">
+        <h2 class="display approach__title" id="approach-title"><span>Never one</span> <span>and done<span class="dot">.</span></span></h2>
+        <div class="approach__side">
+          <p class="approach__lede">We build the work with our clients, measure what it changes and do it again. <span>Launch is where the real feedback starts. We watch how people use it, fix what slows them down and plan the next release together.</span></p>
+          <a class="btn btn--light" href="#solutions">How we work <i aria-hidden="true">→</i></a>
+        </div>
+      </div>
+      <div class="wheel">
+        <div class="wheel__pin">
+          <ul class="wheel__ring" role="list">
+            <li class="tcard"><img src="wheel-victoria.webp" alt="Stacked boxes for Victoria Pool, a pool service and supply company" width="900" height="1125" loading="lazy" decoding="async"></li>
+            <li class="tcard"><img src="wheel-marble.webp" alt="A model holding a Marble Cosmetics lip product" width="900" height="1125" loading="lazy" decoding="async"></li>
+            <li class="tcard"><img src="wheel-kiddco.webp" alt="Hands holding a small orange KiddCo container" width="900" height="1125" loading="lazy" decoding="async"></li>
+            <li class="tcard"><img src="wheel-freeport.webp" alt="A chiropractor talking with a patient at Freeport Family Chiropractic" width="900" height="1125" loading="lazy" decoding="async"></li>
+            <li class="tcard"><img src="wheel-wrap.webp" alt="Installer applying yellow wrap film to a van with The Wrap Guys logo" width="900" height="1125" loading="lazy" decoding="async"></li>
+            <li class="tcard"><img src="wheel-pool-science.webp" alt="The Pool Science Guy mascot beside a pool with water test kits" width="900" height="1125" loading="lazy" decoding="async"></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Solutions: stacking cards -->
+    <section class="solutions" id="solutions" aria-labelledby="solutions-title">
+      <div class="wrap">
+        <h2 class="display" id="solutions-title">Solutions<span class="dot">.</span></h2>
+        <p class="lede">Strategy, design and technology under one roof. The skills that turn an idea into something people use.</p>
+      </div>
+      <ol class="stack wrap" role="list">
+        <li class="scard" style="--i:0"><a href="#solutions"><span class="scard__num">01</span><h3>Brand strategy &amp; design<span>.</span></h3><p>A brand system teams can actually use.</p></a></li>
+        <li class="scard" style="--i:1"><a href="#solutions"><span class="scard__num">02</span><h3>Marketing &amp; content<span>.</span></h3><p>One idea, and every piece it needs.</p></a></li>
+        <li class="scard" style="--i:2"><a href="#solutions"><span class="scard__num">03</span><h3>Products &amp; platforms<span>.</span></h3><p>Tested with people. Built to maintain.</p></a></li>
+        <li class="scard" style="--i:3"><a href="#solutions"><span class="scard__num">04</span><h3>Commerce<span>.</span></h3><p>A storefront that fits how you sell.</p></a></li>
+        <li class="scard" style="--i:4"><a href="#solutions"><span class="scard__num">05</span><h3>Customer experience<span>.</span></h3><p>Fewer handoffs. Fewer restarts.</p></a></li>
+        <li class="scard" style="--i:5"><a href="#solutions"><span class="scard__num">06</span><h3>Applied AI<span>.</span></h3><p>Measured on real work, checked by people.</p></a></li>
+      </ol>
+    </section>
+
+    <!-- 5b. Growth system: sticky ring + scrolling steps -->
+    <section class="growth" id="growth" aria-labelledby="growth-title">
+      <h2 class="growth__title wrap" id="growth-title">Expert-led, AI-powered<br>growth operating system<span class="dot">.</span></h2>
+      <div class="growth__body wrap">
+        <div class="growth__ring" aria-hidden="true"><canvas></canvas></div>
+        <div class="growth__steps">
+          <article class="growth__step">
+            <span class="growth__num">01</span>
+            <h3>Find the channels that matter most</h3>
+            <p>We look at your market, your numbers and your customers to see where growth will come from first, so the budget goes there.</p>
+          </article>
+          <article class="growth__step">
+            <span class="growth__num">02</span>
+            <h3>Build a brand people remember</h3>
+            <p>A clear story, a look that holds together and a site that turns visits into calls, bookings and sales.</p>
+          </article>
+          <article class="growth__step">
+            <span class="growth__num">03</span>
+            <h3>Launch campaigns that convert</h3>
+            <p>Search, social, email and local listings, planned as one system instead of separate jobs.</p>
+          </article>
+          <article class="growth__step">
+            <span class="growth__num">04</span>
+            <h3>Measure everything that moves</h3>
+            <p>Tracking is set up before launch, so every lead, call and sale shows up in one simple report.</p>
+          </article>
+          <article class="growth__step">
+            <span class="growth__num">05</span>
+            <h3>Improve every week with AI</h3>
+            <p>AI tools help us test copy, spot trends and catch problems early. People make the final calls.</p>
+          </article>
+          <article class="growth__step">
+            <span class="growth__num">06</span>
+            <h3>Scale what works</h3>
+            <p>When a channel pays off, we put more behind it and repeat the pattern in new markets.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Ideas & news + CTA cards -->
+    <section class="ideas" id="ideas" aria-labelledby="ideas-title">
+      <div class="wrap">
+        <h2 class="display" id="ideas-title">Ideas &amp; news<span class="dot">.</span></h2>
+        <a class="feature" href="#ideas">
+          <span class="feature__media"><img src="defaults-editorial.webp" alt="A blue glass sphere among amber and clear optical blocks" width="1024" height="768" loading="lazy" decoding="async"></span>
+          <span class="pill pill--l">Ideas</span>
+          <span class="pill pill--r">6 min read</span>
+        </a>
+        <div class="feature__meta">
+          <time datetime="2026-11-18">November 18, 2026</time>
+          <p><strong>Good defaults are a design decision.</strong> What we choose for people before they click matters as much as the choices we give them next.</p>
+        </div>
+
+        <div class="cta-grid" id="contact">
+          <a class="cta cta--white" href="#work">
+            <span class="cta__label">Work.</span>
+            <span class="cta__title">Check our latest work.</span>
+            <span class="cta__arrow" aria-hidden="true">→</span>
+          </a>
+          <a class="cta cta--cream" href="mailto:hello@example.com">
+            <span class="cta__label">Contact.</span>
+            <span class="cta__title">Ready to talk?</span>
+            <span class="cta__arrow" aria-hidden="true">→</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6b. Global footprint: dotted world map -->
+    <section class="reach" aria-labelledby="reach-title">
+      <div class="reach__inner wrap">
+        <div class="reach__copy">
+          <h2 class="reach__title" id="reach-title">Our footprint is global<span class="dot">.</span></h2>
+          <p class="reach__text">We bring the same care to every brand we work with, wherever it is. Strategy, design and marketing from one team, across every time zone.</p>
+          <a class="reach__btn" href="#contact">Get in touch <i aria-hidden="true">→</i></a>
+        </div>
+        <div class="reach__side">
+          <div class="reach__map" role="img" aria-label="Dotted world map with Rawalpindi, Sydney and Victoria highlighted"></div>
+          <div class="reach__cities" aria-label="Show a city on the map">
+            <button class="reach__city" type="button" aria-pressed="false">Rawalpindi</button>
+            <button class="reach__city" type="button" aria-pressed="false">Sydney</button>
+            <button class="reach__city" type="button" aria-pressed="false">Victoria</button>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- 7a. Footer links (scroll normally, above the reveal) -->
+    <div class="footer-links">
+      <div class="footer-links__inner wrap">
+        <div class="fgrid">
+          <div class="fgrid__brand">
+            <a class="fgrid__logo" href="#" aria-label="Vital Web Solution home"><img src="vital-header-light.svg" alt="Vital Web Solution" width="508" height="240"></a>
+            <p>Vital Web Solution is a results-driven agency helping brands grow through clear strategy, creative design and data-backed marketing.</p>
+          </div>
+
+          <div class="fgrid__col">
+            <h2 class="fgrid__head">Contact</h2>
+            <ul class="fgrid__list fgrid__list--icons" role="list">
+              <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s-7-6.6-7-12a7 7 0 0 1 14 0c0 5.4-7 12-7 12z" fill="currentColor"/><circle cx="12" cy="10" r="2.6" fill="#050608"/></svg><span>123 Example Street, Suite 100<br>Your City, ST 00000</span></li>
+              <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z" fill="currentColor"/></svg><a href="tel:+15550102030">+1 (555) 010-2030</a></li>
+              <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6.5A1.5 1.5 0 0 1 4.5 5h15A1.5 1.5 0 0 1 21 6.5v11a1.5 1.5 0 0 1-1.5 1.5h-15A1.5 1.5 0 0 1 3 17.5zm2 .9v.3l7 4.6 7-4.6v-.3z" fill="currentColor"/></svg><a href="mailto:hello@example.com">hello@example.com</a></li>
+            </ul>
+          </div>
+
+          <nav class="fgrid__col" aria-label="Quick links">
+            <h2 class="fgrid__head">Quick Link</h2>
+            <ul class="fgrid__list" role="list">
+              <li><a href="#">Home</a></li>
+              <li><a href="#work">Our Work</a></li>
+              <li><a href="#services">Services</a></li>
+              <li><a href="#solutions">Solutions</a></li>
+            </ul>
+          </nav>
+
+          <div class="fgrid__col">
+            <h2 class="fgrid__head">Partners</h2>
+            <div class="fgrid__badges">
+              <div class="fbadge"><img src="partners--google-partner.webp" alt="Google Partner" width="280" height="280" loading="lazy" decoding="async"></div>
+              <div class="fbadge"><img src="partners--tiktok-partner.webp" alt="TikTok Marketing Partner" width="280" height="280" loading="lazy" decoding="async"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="fbar">
+        <p class="fbar__legal">© 2026 Vital Web Solution. All Rights Reserved. <span aria-hidden="true">|</span> <a href="#">Privacy Policy</a> <span aria-hidden="true">|</span> <a href="#">Terms &amp; Conditions</a></p>
+        <nav class="fbar__social" aria-label="Social media"><a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 21v-7.5H16l.4-3h-2.9V8.6c0-.9.25-1.5 1.5-1.5h1.6V4.4a21 21 0 0 0-2.3-.1c-2.3 0-3.8 1.4-3.8 3.9v2.3H8v3h2.5V21z" fill="currentColor"/></svg></a><a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="4.5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="3.6" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="16.8" cy="7.2" r="1.1" fill="currentColor"/></svg></a><a href="#" aria-label="LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 9h3v10H5zm1.5-5a1.75 1.75 0 1 1 0 3.5 1.75 1.75 0 0 1 0-3.5zM10 9h2.9v1.4c.4-.8 1.4-1.6 2.9-1.6 3.1 0 3.7 2 3.7 4.6V19h-3v-4.9c0-1.2 0-2.6-1.6-2.6s-1.9 1.2-1.9 2.5v5h-3z" fill="currentColor"/></svg></a></nav>
+      </div>
+    </div>
+    </div>
+
+    <!-- 7b. Footer artwork and rotating globe -->
+    <footer class="footer">
+      <div class="footer__globe" aria-hidden="true"></div>
+      <div class="footer__stage wrap">
+        <h2 class="footer__artwork">
+          <img src="footer-collage.png" alt="We work for people around the globe." width="1684" height="934" loading="lazy" decoding="async">
+        </h2>
+      </div>
+    </footer>
+  </div>
+  </main>
+</body>
+</html>
